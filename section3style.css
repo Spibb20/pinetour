@@ -1,0 +1,182 @@
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+body {
+  width: 100%;
+  height: 100vh;
+}
+
+.RoadmapContainer {
+  width: 100%;
+  height: 1022px;
+  background-image: url(./images/roadmap.png);
+  background-repeat: no-repeat;
+  background-size: cover;
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 10px;
+}
+
+.blur {
+  width: 100%;
+  height: 204px;
+  padding: 120px;
+}
+
+.sc3title {
+  width: 100%;
+  height: 85px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 10px;
+}
+
+.sc3top {
+  color: black;
+  text-align: center;
+  font-size: 42px;
+  font-weight: 600;
+}
+
+.sc3bot {
+  color: rgba(24, 24, 27, 0.7);
+  text-align: center;
+  font-size: 20px;
+  font-weight: 500;
+}
+
+.sc3main {
+  width: 100%;
+  height: 818px;
+  padding: 59px;
+  padding-left: 120px;
+  padding-right: 120px;
+  padding-bottom: 120px;
+  position: relative;
+}
+
+.mainContainer {
+  width: 1200px;
+  height: 100%;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  position: relative;
+}
+
+.mainleft {
+  width: 1200px;
+  height: 640px;
+  display: flex;
+  width: 513px;
+  flex-direction: column;
+  align-items: flex-start;
+  position: relative;
+  gap: 20px;
+}
+
+.pinImg {
+  width: 245px;
+  height: 245px;
+  position: absolute;
+  opacity: 0.5;
+}
+
+.SukhbaatarpinImg {
+  top: 160px;
+  left: 1085px;
+}
+
+.AmarbayasgalantpinImg {
+  top: 42px;
+  left: 905px;
+}
+
+.Amarbayasgalant:hover ~ .AmarbayasgalantpinImg {
+  opacity: 1;
+}
+
+.Sukhbaatarsq:hover ~ .SukhbaatarpinImg {
+  opacity: 1;
+}
+
+.container {
+  width: 100%;
+  display: flex;
+  height: 112px;
+  padding: 30px 30px 30px 0px;
+  border-radius: 120px;
+  position: relative;
+}
+
+.container {
+  display: flex;
+  padding-left: 30px;
+  justify-content: space-between;
+  align-items: center;
+  position: relative;
+}
+
+.Sukhbaatarsq {
+  background-color: #eee9d9;
+}
+
+.Amarbayasgalant {
+  background-color: rgba(139, 184, 193, 0.8);
+}
+
+.Khorgiin {
+  background-color: rgba(170, 216, 215, 0.8);
+}
+
+.Terkhiin {
+  background-color: rgba(139, 192, 189, 0.8);
+}
+
+.Khuvsgul {
+  background-color: rgba(151, 204, 224, 0.8);
+}
+
+.LocationInfo {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 4px;
+}
+
+.LocationName {
+  font-size: 24px;
+  font-weight: 500;
+}
+
+.LocationDetails {
+  display: flex;
+  gap: 12px;
+  align-items: center;
+}
+
+.locAimag {
+  font-size: 12px;
+  font-weight: 400;
+}
+
+.DayContainer {
+  width: 52px;
+  height: 52px;
+  border-radius: 50%;
+  background-color: white;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.dayText {
+  text-align: center;
+  font-size: 14px;
+  color: black;
+  font-weight: 500;
+}
