@@ -115,23 +115,14 @@ body {
   height: 370px;
   border-radius: 40px;
   position: absolute;
-  background: linear-gradient(
-      0deg,
-      rgba(34, 34, 34, 0.03) 0%,
-      rgba(34, 34, 34, 0.03) 100%
-    ),
-    linear-gradient(
-      0deg,
-      rgba(157, 184, 218, 0.2) 0%,
-      rgba(157, 184, 218, 0.2) 100%
-    ),
-    url(<path-to-image>) lightgray -207.022px 0px / 321.45% 128.429% no-repeat;
+  object-fit: cover;
+  opacity: 0.85;
 }
 
 .txtcard {
   position: absolute;
   width: 300px;
-  color: rgba(253, 253, 254, 0.8);
+  color: rgba(253, 253, 254, 1);
   text-align: center;
   text-shadow: 0px 4px 4.9px rgba(0, 0, 0, 0.65);
   font-family: "Bebas Neue";
@@ -143,10 +134,20 @@ body {
   z-index: 10;
 }
 
-.card:hover {
-  background-color: grey;
-  border: solid black 20px;
+.hover-black {
+  width: 100%;
+  height: 100%;
+  position: absolute;
+  background-color: black;
   opacity: 0;
+  box-shadow: -8px -8px 0px 0px rgba(31, 114, 170, 0.46),
+    8px 8px 0px 0px rgba(41, 114, 139, 0.25);
+  border-radius: 40px;
+}
+
+.hover-black:hover {
+  opacity: 0.6;
+  transition: opacity 0.5s;
 }
 
 .RoadmapContainer {
@@ -159,12 +160,6 @@ body {
   flex-direction: column;
   align-items: flex-start;
   gap: 10px;
-}
-
-.blur {
-  width: 100%;
-  height: 204px;
-  padding: 120px;
 }
 
 .sc3title {
@@ -193,15 +188,13 @@ body {
 .sc3main {
   width: 100%;
   height: 818px;
-  padding: 59px;
-  padding-left: 120px;
-  padding-right: 120px;
-  padding-bottom: 120px;
+  padding: 59px 120px 120px 120px;
+  position: relative;
 }
 
 .mainContainer {
   width: 1200px;
-  height: 100vh;
+  height: 100%;
   display: flex;
   justify-content: space-between;
   align-items: center;
@@ -209,50 +202,78 @@ body {
 }
 
 .mainleft {
-  height: 100vh;
-  display: flex;
   width: 513px;
+  height: auto;
+  display: flex;
   flex-direction: column;
-  align-items: flex-start;
   gap: 20px;
 }
 
-.mainright {
-  background-color: cadetblue;
+.locationGroup {
+  position: relative;
 }
 
 .container {
-  background-color: aqua;
   width: 100%;
-  display: flex;
   height: 112px;
-  padding: 30px 30px 30px 0px;
-  align-items: center;
-  border-radius: 120px;
-  background-color: #eee9d9;
-}
-
-.container {
+  padding: 30px;
   display: flex;
-  padding-left: 30px;
-  justify-content: space-between;
   align-items: center;
+  justify-content: space-between;
+  border-radius: 120px;
+  position: relative;
 }
 
+.Sukhbaatar {
+  background-color: #eee9d9;
+  opacity: 0.8;
+}
 .Amarbayasgalant {
   background-color: rgba(139, 184, 193, 0.8);
 }
-
 .Khorgiin {
   background-color: rgba(170, 216, 215, 0.8);
 }
-
 .Terkhiin {
   background-color: rgba(139, 192, 189, 0.8);
 }
-
 .Khuvsgul {
   background-color: rgba(151, 204, 224, 0.8);
+}
+
+.pinImg {
+  position: absolute;
+  z-index: 12;
+  width: 245px;
+  height: 245px;
+  transform: translate(-50%, -50%);
+  opacity: 0;
+}
+
+.Sukhbaatar:hover + .SukhbaatarpinImg {
+  top: 330px;
+  left: 1000px;
+  opacity: 1;
+}
+.Amarbayasgalant:hover + .AmarbayasgalantpinImg {
+  top: 100px;
+  left: 830px;
+  opacity: 1;
+}
+.Khorgiin:hover + .KhorgiinpinImg {
+  top: 100px;
+  left: 630px;
+  opacity: 1;
+}
+.Terkhiin:hover + .TerkhiinpinImg {
+  top: 100px;
+  left: 630px;
+  opacity: 1;
+}
+.Khuvsgul:hover + .KhuvsgulpinImg {
+  top: -400px;
+  left: 650px;
+  opacity: 1;
 }
 
 .LocationInfo {
@@ -294,7 +315,6 @@ body {
   color: black;
   font-weight: 500;
 }
-
 .PriceFooter {
   width: 100%;
   height: 1120px;
